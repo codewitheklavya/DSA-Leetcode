@@ -4,17 +4,15 @@ public:
         int low = 0;
         int mid = 0;
         int high = nums.size()-1;
-        while(mid<=high){
+        while(high>=mid){
             if(nums[mid]==2){
                 swap(nums[high],nums[mid]);
                 high--;
-            }
-            else if(nums[mid] == 0){
-                swap(nums[low],nums[mid]);
+            }else if(nums[mid]==0){
+                swap(nums[mid],nums[low]);
                 low++;
                 mid++;
-            }
-            else{
+            }else{
                 mid++;
             }
         }
