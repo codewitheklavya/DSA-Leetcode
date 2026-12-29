@@ -1,1 +1,1 @@
-<h2>remove-element Notes</h2><hr>[ Time taken: 7m 54s ]
+<h2>remove-element Notes</h2><hr>[ Time taken: 5m 11s ]
